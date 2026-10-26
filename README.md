@@ -125,4 +125,4 @@ For ablation study, simply run
 ```
 then put the resulting json files under `Reproduce/results/ablation`.
 
-**UPDATE:**  We released the raw traffic dataset at [BaiduDisk](https://pan.baidu.com/s/14Mdzs18brsPPjpKVtPApJA?pwd=e9eg) for researchers to perform Wireshark dissection. Moreover, the Wireshark plugins to parse these traffic are released [Here](https://github.com/SIGPET-SEU/Wireshark-CPlugin).
+**UPDATE:**  We released the raw traffic dataset at [BaiduDisk](https://pan.baidu.com/s/1-YDtcBtE-Iynkt712XXHuQ?pwd=1avk) for researchers to perform Wireshark dissection. Moreover, the Wireshark plugins to parse these traffic are released [Here](https://github.com/SIGPET-SEU/Wireshark-CPlugin).
